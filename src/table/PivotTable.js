@@ -107,6 +107,8 @@ export const PivotTable = function (refs, layout, response, options = {}) {
         showSubTotals: !!layout.showColSubTotals,
         showTotals: !!layout.showColTotals,
         hideEmpty: this.options.hideEmptyRows,
+        // Rows are always filtered when hideEmptyRows is set: the removed items only produce rows that
+        // hideEmpty would hide anyway, so the output is the same, but the axis is smaller.
         filterNoData: this.options.hideEmptyRows,
     };
 
@@ -138,7 +140,7 @@ export const PivotTable = function (refs, layout, response, options = {}) {
     this.legendDisplayStrategy = layout.legendDisplayStrategy;
 
     this.valueCounter = 0;
-};;
+};
 
 PivotTable.prototype.initialize = function() {
 

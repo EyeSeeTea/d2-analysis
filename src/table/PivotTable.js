@@ -66,7 +66,7 @@ import { WHITE_COLOR, BLACK_COLOR } from '../table/PivotTableConstants';
  * @param {object} rowAxis
  * @param {object} [options={}]
  */
-export const PivotTable = function (refs, layout, response, options = {}) {
+export const PivotTable = function(refs, layout, response, options = {}) {
     this.options = {
         renderLimit: 100000,
         renderOffset: 1,
@@ -134,7 +134,8 @@ export const PivotTable = function (refs, layout, response, options = {}) {
     this.optionConfig = refs.optionConfig;
     this.uiManager = refs.uiManager;
 
-    this.legendSet = isObject(layout.legendSet) ? this.appManager.getLegendSetById(layout.legendSet.id) : null;
+    this.legendSet = isObject(layout.legendSet)
+    ? this.appManager.getLegendSetById(layout.legendSet.id) : null;
 
     this.legendDisplayStyle = layout.legendDisplayStyle;
     this.legendDisplayStrategy = layout.legendDisplayStrategy;

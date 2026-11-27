@@ -135,7 +135,7 @@ export const PivotTable = function(refs, layout, response, options = {}) {
     this.uiManager = refs.uiManager;
 
     this.legendSet = isObject(layout.legendSet)
-    ? this.appManager.getLegendSetById(layout.legendSet.id) : null;
+        ? this.appManager.getLegendSetById(layout.legendSet.id) : null;
 
     this.legendDisplayStyle = layout.legendDisplayStyle;
     this.legendDisplayStrategy = layout.legendDisplayStrategy;
